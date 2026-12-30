@@ -1,5 +1,5 @@
 # Learn_Your_Courses
-![Do like this image](https://media.licdn.com/dms/image/D4D12AQGLrP7ZZbKmoQ/article-cover_image-shrink_720_1280/0/1679398470655?e=2147483647&v=beta&t=SvSgoSBDFkLUAy2pbKUl1vX_ptfw7C0UfvK7909Rrxg)
+![Do like this image](images/img_python.png)
 
 # Intro_to_Programming :
 Bienvenue au cours d'introduction à la programmation. 
